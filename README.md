@@ -140,14 +140,14 @@ A curated list of the best open-source AI financial copilots, AI-assisted ERP & 
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI in accounting and financial copilot market is estimated at **$9.3B–$10.9B in 2026** (up from ~$4.4B–$7.5B in 2025), growing at a **39%–44% CAGR**. The sector exhibits **medium concentration**: it is concentrated at the core—where legacy ERP and accounting giants (Microsoft, Intuit, Sage, Xero) natively embed AI copilots into existing ledgers—while remaining **highly fragmented** at the edge across hundreds of specialized AI-first startups (e.g., autonomous AP, OCR, and reconciliation tools).
 
-* [Sage Copilot (AI Assistant)](https://sage.com) - Generative AI assistant embedded across Sage Intacct and Sage Accounting that automates invoicing, cash flow forecasting, variance analysis, and close tasks.
-
-* [Intuit Assist (QuickBooks AI)](https://intuit.com) - Generative AI financial assistant built into QuickBooks Online offering automated categorization, cash flow insights, invoice reminders, and tax prep guidance.
-
-* [Xero JAX (Just Ask Xero)](https://xero.com) - AI-powered business companion and copilot inside Xero enabling users to generate quotes, send invoices, track cash flow, and query financial data via web, WhatsApp, and email.
-
-* [Microsoft Copilot for Finance](https://microsoft.com) - Role-based AI copilot embedded in Excel, Outlook, and Dynamics 365 to streamline variance analysis, data reconciliation, and AR collections.
-
-* [Vic.ai](https://vic.ai) - Autonomous AI accounting and accounts payable platform specializing in touchless invoice processing, GL coding predictions, and PO matching.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Copilot for Finance](https://microsoft.com) | Role-based AI copilot embedded in Excel, Outlook, and Dynamics 365 to streamline variance analysis, data reconciliation, and AR collections. | Included with Microsoft 365 Copilot (**$21/user/mo** Business or **$30/user/mo** Enterprise, atop M365 base plan) | **30-day free trial** for M365 Copilot (up to 25 seats for SMBs; requires qualifying M365 base plan) | **~$331.8B** FY26 revenue / **~$3.5T** market cap |
+| [Intuit Assist (QuickBooks AI)](https://intuit.com) | Generative AI financial assistant built into QuickBooks Online offering automated categorization, cash flow insights, invoice reminders, and tax prep guidance. | Included with QuickBooks Online (Simple Start from **$35/mo**; Essentials, Plus, Advanced tiers) | **30-day free trial** with full access to selected tier; restricted **QuickBooks Free** plan (2 invoices/mo, no accountant access) | **~$21.45B** FY26 revenue / **~$71B–$92B** market cap |
+| [Sage Copilot (AI Assistant)](https://sage.com) | Generative AI assistant embedded across Sage Intacct and Sage Accounting that automates invoicing, cash flow forecasting, variance analysis, and close tasks. | Included with Sage Accounting (from **£20/mo** / **~$25/mo**); Sage Intacct from **~$10,920/yr** | **30-day free trial** on Sage Accounting (1 free Copilot license per practice for accountants); Sage Intacct is demo-only | **~£2.78B (~$3.5B)** FY26 revenue / **~£11.5B–£13.4B** market cap |
+| [Xero JAX (Just Ask Xero)](https://xero.com) | AI-powered business companion and copilot inside Xero enabling users to generate quotes, send invoices, track cash flow, and query financial data via web, WhatsApp, and email. | Included across Xero plans: Early/Lite from **$25/mo** (20 invoices, 5 bills/mo), Growing **$55/mo**, Established **$90/mo** | **30-day free trial** (no credit card required, full feature access during trial) | **~NZ$2.82B (~$1.6B)** FY26 revenue / **~NZ$11.5B–NZ$13.5B** market cap |
+| [Vic.ai](https://vic.ai) | Autonomous AI accounting and accounts payable platform specializing in touchless invoice processing, GL coding predictions, and PO matching. | **~$30,000–$100,000+/yr** (annual enterprise contracts based on invoice volume & modules) | **No free trial or free tier** (demo and sales consultation only) | **~$15M–$32.5M** est. annual revenue / **~$220M+** est. valuation |
